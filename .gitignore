@@ -42,3 +42,9 @@ next-env.d.ts
 
 # PM2 logs
 /logs
+
+# Claude Code internal files
+.claude/
+
+# Reference screenshots
+image.png
