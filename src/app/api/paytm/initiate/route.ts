@@ -24,6 +24,16 @@ const PLAN_LABELS: Record<string, string> = {
     "tax-business": "Business Tax Filing",
 };
 
+// Maps plan key → valid service_interest slug in Directus leads collection
+const PLAN_SERVICE_INTEREST: Record<string, string> = {
+    "starter": "web-development",
+    "professional": "web-development",
+    "biz-basic": "business-registration",
+    "biz-growth": "business-registration",
+    "tax-individual": "compliance-taxation",
+    "tax-business": "compliance-taxation",
+};
+
 export async function POST(request: Request) {
     try {
         const body = await request.json();
@@ -44,12 +54,13 @@ export async function POST(request: Request) {
                     email: customerInfo.email,
                     phone: customerInfo.phone || null,
                     company: customerInfo.company || null,
-                    service_interest: PLAN_LABELS[plan] || plan,
+                    service_interest: PLAN_SERVICE_INTEREST[plan] || "other",
                     message: [
+                        `Plan: ${PLAN_LABELS[plan] || plan}`,
                         customerInfo.jobTitle ? `Job Title: ${customerInfo.jobTitle}` : null,
                         customerInfo.projectDescription ? `Project: ${customerInfo.projectDescription}` : null,
                     ].filter(Boolean).join("\n") || null,
-                    source: `Checkout — ${PLAN_LABELS[plan] || plan}`,
+                    source: "checkout",
                 }),
             }).catch((err) => console.error("Checkout lead save error:", err));
         }
@@ -123,6 +134,9 @@ export async function POST(request: Request) {
                 orderId,
                 amount,
                 mid,
+                plan,
+                planLabel: PLAN_LABELS[plan] || plan,
+                customerInfo,
             });
         } else {
             console.error("Paytm init error:", data);

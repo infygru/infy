@@ -11,6 +11,7 @@ function SuccessContent() {
     const orderId = searchParams.get("orderId") || "";
     const txnId = searchParams.get("txnId") || "";
     const amount = searchParams.get("amount") || "";
+    const plan = searchParams.get("plan") || "";
 
     const formattedAmount = amount
         ? `₹${parseFloat(amount).toLocaleString("en-IN")}`
@@ -30,8 +31,14 @@ function SuccessContent() {
                     Thank you for your order. Our team will reach out to you within 24 hours to kick off your project.
                 </p>
 
-                {(orderId || txnId || formattedAmount) && (
+                {(orderId || txnId || formattedAmount || plan) && (
                     <div className="bg-slate-50 rounded-2xl border border-slate-200 p-6 mb-8 text-left space-y-3">
+                        {plan && (
+                            <div className="flex justify-between text-sm">
+                                <span className="text-slate-500 font-medium">Plan</span>
+                                <span className="font-bold text-slate-900">{plan}</span>
+                            </div>
+                        )}
                         {formattedAmount && (
                             <div className="flex justify-between text-sm">
                                 <span className="text-slate-500 font-medium">Amount Paid</span>

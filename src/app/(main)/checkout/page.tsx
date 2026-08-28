@@ -112,7 +112,7 @@ function CheckoutForm() {
                 throw new Error(data.error || "Failed to initiate payment");
             }
 
-            const { txnToken, orderId, amount, mid } = data;
+            const { txnToken, orderId, amount, mid, planLabel } = data;
 
             // Load Paytm JS SDK
             const scriptUrl = `https://securegw.paytm.in/merchantpgpui/checkoutjs/merchants/${mid}.js`;
@@ -158,6 +158,7 @@ function CheckoutForm() {
                                 orderId: txnData.ORDERID || orderId,
                                 txnId: txnData.TXNID || "",
                                 amount: txnData.TXNAMOUNT || amount,
+                                plan: planLabel || "",
                             });
                             window.location.href = `/payment-success?${params.toString()}`;
                         } else {
