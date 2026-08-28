@@ -59,7 +59,7 @@ function RotatingWord() {
         return () => clearInterval(t);
     }, []);
     return (
-        <span className="relative inline-block overflow-hidden h-[1.1em] align-bottom">
+        <span className="relative inline-block overflow-hidden h-[1.1em] align-middle">
             <motion.span
                 key={index}
                 initial={{ y: "100%", opacity: 0 }}
@@ -186,8 +186,7 @@ export function HomeClient({
                             We Build. We Automate.
                             <br />
                             <span className="inline-flex items-center gap-3 mt-1">
-                                <span className="text-slate-400 font-black">You</span>
-                                {" "}
+                                <span className="text-slate-400 font-black">We Deliver</span>
                                 <RotatingWord />
                                 <span className="text-slate-400">.</span>
                             </span>
