@@ -3,6 +3,18 @@ import nodemailer from "nodemailer";
 
 const DIRECTUS_URL = process.env.NEXT_PUBLIC_DIRECTUS_URL || "https://api.infygru.com";
 
+const SERVICE_SLUG_MAP: Record<string, string> = {
+  "Web Development": "web-development",
+  "Cloud Migration": "cloud-migration",
+  "n8n Automation": "n8n-automation",
+  "Business Registration": "business-registration",
+  "Compliance & Taxation": "compliance-taxation",
+  "Security Operations": "security-operations",
+  "Digital Transformation": "digital-transformation",
+  "Data Analytics": "data-analytics",
+  "Other": "other",
+};
+
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
@@ -23,9 +35,9 @@ export async function POST(req: NextRequest) {
         email,
         phone: phone || null,
         company: company || null,
-        service_interest: service,
+        service_interest: SERVICE_SLUG_MAP[service] || "other",
         message,
-        source: "Website Contact Form",
+        source: "website",
       }),
     });
 

@@ -76,7 +76,7 @@ export default function Contact() {
                     firstName: step3.name,
                     lastName: "",
                     email: step3.email,
-                    phone: step3.phone,
+                    phone: step3.phone ? `+91${step3.phone.replace(/^\+91/, "")}` : "",
                     company: step3.company,
                     service: step1.service,
                     message: `Timeline: ${step2.timeline} | Budget: ${step2.budget} | Team size: ${step2.size}`,
