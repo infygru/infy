@@ -7,14 +7,20 @@ export const metadata: Metadata = {
     description: "Infygru is a Chennai-based IT company delivering custom web development (Next.js), company registration, GST filing, n8n automation, cloud migration, and DevOps for startups and enterprises across India.",
     keywords: [
         "about Infygru",
+        "Infygru Private Limited Chennai",
         "web development company Chennai",
         "IT company Chennai India",
+        "top IT company Chennai",
         "company registration services Chennai",
         "enterprise web development company India",
         "n8n automation experts India",
         "cloud migration company Chennai",
         "digital transformation consulting India",
-        "top IT company Chennai",
+        "software development company Chennai",
+        "IT services company Chennai",
+        "best IT company in Chennai",
+        "technology company Chennai India",
+        "IT outsourcing company India",
     ],
     alternates: { canonical: "https://infygru.com/about" },
     openGraph: {
@@ -39,7 +45,15 @@ const faqSchema = {
             name: "Where is Infygru located?",
             acceptedAnswer: {
                 "@type": "Answer",
-                text: "We are headquartered in Chennai, India, but we serve enterprise clients globally across different timezones.",
+                text: "Infygru is headquartered at 16, Murahari Street, West Saidapet, Chennai, Tamil Nadu – 600015, India. We serve enterprise clients globally across different timezones with remote-first delivery.",
+            },
+        },
+        {
+            "@type": "Question",
+            name: "What services does Infygru offer?",
+            acceptedAnswer: {
+                "@type": "Answer",
+                text: "Infygru offers web development (Next.js, React), n8n workflow automation, cloud migration (AWS, Azure, GCP), DevOps, data analytics, AI & computer vision, ServiceNow implementation, cybersecurity, company registration (Private Limited, LLP, OPC), GST registration & filing, trademark registration, MSME registration, ITR filing, and compliance & taxation services.",
             },
         },
         {
@@ -47,7 +61,7 @@ const faqSchema = {
             name: "What industries do you work with?",
             acceptedAnswer: {
                 "@type": "Answer",
-                text: "We work with a wide range of industries including finance, healthcare, e-commerce, and manufacturing, providing tailored digital transformation solutions.",
+                text: "We work with a wide range of industries including healthcare, fintech, e-commerce, manufacturing, food & beverage, logistics, education, and professional services — providing tailored digital transformation, web development, and business compliance solutions.",
             },
         },
         {
@@ -55,7 +69,31 @@ const faqSchema = {
             name: "Do you provide ongoing support after project completion?",
             acceptedAnswer: {
                 "@type": "Answer",
-                text: "Yes, we offer continuous support and maintenance SLAs to ensure your systems run smoothly with 99.9% uptime.",
+                text: "Yes, we offer continuous support and maintenance SLAs to ensure your systems run smoothly with 99.9% uptime. All web development projects include a 30-day post-launch support period, with optional monthly retainers for ongoing maintenance.",
+            },
+        },
+        {
+            "@type": "Question",
+            name: "How much does web development cost at Infygru?",
+            acceptedAnswer: {
+                "@type": "Answer",
+                text: "Website development at Infygru starts from ₹14,999 for a 5-page business website. Custom web applications with CMS and automation start from ₹49,999. Enterprise projects are custom-scoped. All prices include SEO setup, mobile-responsive design, and 1 month of support.",
+            },
+        },
+        {
+            "@type": "Question",
+            name: "How long does company registration take?",
+            acceptedAnswer: {
+                "@type": "Answer",
+                text: "Private Limited Company registration in India takes 5–7 working days through the MCA SPICe+ portal. GST registration takes 3–7 working days. Trademark registration (application filing) takes 2–3 working days. Infygru handles end-to-end documentation and filing.",
+            },
+        },
+        {
+            "@type": "Question",
+            name: "Do you serve clients outside Chennai?",
+            acceptedAnswer: {
+                "@type": "Answer",
+                text: "Yes. While headquartered in Chennai, Infygru serves clients across Bangalore, Mumbai, Hyderabad, Delhi, Coimbatore, and pan-India. We also serve international clients. Remote-first delivery is our default operating model.",
             },
         },
     ],
@@ -173,15 +211,31 @@ export default function About() {
                     <div className="space-y-6">
                         <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
                             <h3 className="text-xl font-bold text-foreground mb-3">Where is Infygru located?</h3>
-                            <p className="text-muted-foreground font-light">We are headquartered in Chennai, India, but we serve enterprise clients globally across different timezones.</p>
+                            <p className="text-muted-foreground font-light">Infygru is headquartered at 16, Murahari Street, West Saidapet, Chennai, Tamil Nadu – 600015. We serve enterprise clients globally with remote-first delivery.</p>
+                        </div>
+                        <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                            <h3 className="text-xl font-bold text-foreground mb-3">What services does Infygru offer?</h3>
+                            <p className="text-muted-foreground font-light">We offer web development (Next.js, React), n8n automation, cloud migration (AWS/Azure/GCP), DevOps, data analytics, AI & computer vision, ServiceNow, cybersecurity, company registration (Pvt Ltd, LLP, OPC), GST registration & filing, trademark, MSME, ITR filing, and compliance services.</p>
                         </div>
                         <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
                             <h3 className="text-xl font-bold text-foreground mb-3">What industries do you work with?</h3>
-                            <p className="text-muted-foreground font-light">We work with a wide range of industries including finance, healthcare, e-commerce, and manufacturing, providing tailored digital transformation solutions.</p>
+                            <p className="text-muted-foreground font-light">We work with healthcare, fintech, e-commerce, manufacturing, food & beverage, logistics, education, and professional services — providing tailored digital transformation, web development, and business compliance solutions.</p>
+                        </div>
+                        <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                            <h3 className="text-xl font-bold text-foreground mb-3">How much does web development cost?</h3>
+                            <p className="text-muted-foreground font-light">Website development starts from ₹14,999 for a 5-page business website. Custom web applications with CMS and automation start from ₹49,999. Enterprise projects are custom-scoped. All include SEO setup, mobile-responsive design, and 1 month of support.</p>
+                        </div>
+                        <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                            <h3 className="text-xl font-bold text-foreground mb-3">How long does company registration take?</h3>
+                            <p className="text-muted-foreground font-light">Private Limited Company registration takes 5–7 working days. GST registration takes 3–7 working days. Trademark filing takes 2–3 working days. We handle end-to-end documentation and filing.</p>
+                        </div>
+                        <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                            <h3 className="text-xl font-bold text-foreground mb-3">Do you serve clients outside Chennai?</h3>
+                            <p className="text-muted-foreground font-light">Yes — we serve clients across Bangalore, Mumbai, Hyderabad, Delhi, Coimbatore, and pan-India. We also serve international clients. Remote-first delivery is our default operating model.</p>
                         </div>
                         <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
                             <h3 className="text-xl font-bold text-foreground mb-3">Do you provide ongoing support after project completion?</h3>
-                            <p className="text-muted-foreground font-light">Yes, we offer continuous support and maintenance SLAs to ensure your systems run smoothly with 99.9% uptime.</p>
+                            <p className="text-muted-foreground font-light">Yes, we offer continuous support and maintenance SLAs with 99.9% uptime guarantee. All web projects include a 30-day post-launch support period with optional monthly retainers.</p>
                         </div>
                     </div>
                 </div>

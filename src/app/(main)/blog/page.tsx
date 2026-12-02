@@ -5,7 +5,20 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
     title: "Blog | IT Insights, Business Tips & Compliance Guides | Infygru",
     description: "Expert articles on business registration, GST compliance, web development, cloud migration, n8n automation, and digital transformation — by Infygru's team.",
-    keywords: ["IT blog India", "business registration guide", "GST compliance tips", "web development articles", "digital transformation blog"],
+    keywords: [
+        "IT blog India",
+        "business registration guide India",
+        "GST compliance tips India",
+        "how to register a company in India",
+        "web development blog India",
+        "Next.js development tutorials",
+        "cloud migration guide India",
+        "n8n automation tutorials",
+        "digital transformation blog India",
+        "cybersecurity tips India",
+        "startup compliance India",
+        "ITR filing guide India",
+    ],
     alternates: { canonical: "https://infygru.com/blog" },
     openGraph: {
         title: "Infygru Blog | IT Insights & Business Compliance Guides",

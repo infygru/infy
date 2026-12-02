@@ -22,20 +22,26 @@ const SERVICE_TITLE_OVERRIDES: Record<string, string> = {
     "compliance-taxation": "GST Filing & ITR Services India | Compliance & Taxation Experts | Infygru",
     "n8n-automation": "n8n Workflow Automation Experts India | Self-Hosted n8n Consulting | Infygru",
     "cloud-migration": "Cloud Migration Services India | AWS, Azure & GCP Experts | Infygru",
-    "devops": "DevOps Consulting India | CI/CD, Kubernetes & Infrastructure as Code | Infygru",
-    "digital-transformation": "Digital Transformation Consulting India | Enterprise IT Strategy | Infygru",
-    "security-operations": "Cybersecurity & SOC Services India | 24/7 Threat Monitoring | Infygru",
-    "data-analytics": "Data Analytics & Business Intelligence India | Custom BI Dashboards | Infygru",
-    "ai-computer-vision": "AI & Computer Vision Solutions India | Custom ML Models | Infygru",
-    "servicenow": "ServiceNow Implementation India | ITSM & Enterprise Workflows | Infygru",
+    "devops": "DevOps Consulting India | CI/CD Pipeline, Kubernetes & Docker Experts | Infygru",
+    "digital-transformation": "Digital Transformation Consulting India | Legacy Modernization Experts | Infygru",
+    "security-operations": "Cybersecurity Services India | SOC, Penetration Testing & ISO 27001 | Infygru",
+    "data-analytics": "Data Analytics & Business Intelligence India | Power BI & Custom Dashboards | Infygru",
+    "ai-computer-vision": "AI & Machine Learning Solutions India | Computer Vision & LLM Experts | Infygru",
+    "servicenow": "ServiceNow Implementation India | Certified ITSM & ESM Consulting | Infygru",
 };
 
 const SERVICE_DESCRIPTION_OVERRIDES: Record<string, string> = {
-    "web-development": "Infygru builds ultra-fast Next.js & React websites for Indian businesses. Get a custom, SEO-optimized website with 90+ Lighthouse score. Serving Chennai, Bangalore, Mumbai & all India. Free consultation.",
-    "business-registration": "Register your company in India in 5–7 days. Private Limited, LLP, OPC, GST registration, Trademark, MSME & more. Expert CAs and Company Secretaries. Transparent pricing from ₹2,499.",
-    "compliance-taxation": "Expert GST return filing, ITR filing, ROC compliance & IATF certification. CAs serving startups and enterprises across India. Never miss a deadline. Get a free compliance audit.",
-    "n8n-automation": "Self-hosted n8n workflow automation to replace Zapier/Make. Unlimited executions, full data sovereignty, and expert setup. Save 200+ hours/month. Free workflow discovery workshop.",
-    "cloud-migration": "Zero-downtime migration to AWS, Azure, or GCP. Certified cloud architects, 30–50% cost reduction, and 99.9% uptime SLA. Free infrastructure assessment.",
+    "web-development": "Infygru builds ultra-fast Next.js & React websites for Indian businesses. Custom, SEO-optimized websites with 90+ Lighthouse score. E-commerce, SaaS, and enterprise portals. Serving Chennai, Bangalore, Mumbai & all India. Free consultation.",
+    "business-registration": "Register your company in India in 5–7 days. Private Limited, LLP, OPC, GST registration, Trademark, MSME, FSSAI & more. Expert CAs and Company Secretaries. Transparent pricing from ₹2,499.",
+    "compliance-taxation": "Expert GST return filing, ITR filing, ROC compliance & IATF certification. Qualified CAs serving startups and enterprises across India. Never miss a deadline. Get a free compliance audit.",
+    "n8n-automation": "Self-hosted n8n workflow automation to replace Zapier/Make.com. Unlimited executions, full data sovereignty, and expert setup. Save 200+ hours/month. Free workflow discovery workshop.",
+    "cloud-migration": "Zero-downtime migration to AWS, Azure, or GCP. Certified cloud architects with 30–50% cost reduction guarantee and 99.9% uptime SLA. Serving enterprises across India. Free infrastructure assessment.",
+    "devops": "Expert DevOps consulting in India. CI/CD pipeline setup with GitHub Actions, Kubernetes, Docker & Terraform. Reduce deployment time by 60%. Sub-10-minute deployments. Serving startups to enterprises. Free pipeline audit.",
+    "digital-transformation": "Digital transformation consulting for Indian enterprises. Legacy system modernization, cloud migration roadmap, and process automation. 35–60% operational cost reduction. Free digital maturity assessment.",
+    "security-operations": "24/7 cybersecurity monitoring and SOC services in India. Penetration testing (OWASP), ISO 27001 compliance, incident response in 15 minutes. SIEM setup with Splunk/Sentinel. Free security gap assessment.",
+    "data-analytics": "Business intelligence and data analytics services in India. Custom Power BI, Metabase & React dashboards, predictive analytics models, data warehouse setup. 4–6 week delivery with training. Free data audit.",
+    "ai-computer-vision": "Custom AI and computer vision solutions in India. Object detection, defect recognition, LLM-powered document intelligence with 95%+ accuracy. PyTorch/TensorFlow. Edge deployment support. Free proof-of-concept.",
+    "servicenow": "Certified ServiceNow implementation in India. ITSM, HRSD, CSM and FSM modules. Reduce ticket resolution time by 40–65%. Custom Scoped App development and third-party integrations. Free platform demo.",
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {

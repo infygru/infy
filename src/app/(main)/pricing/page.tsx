@@ -107,10 +107,86 @@ const pricingSchema = {
     },
 };
 
+const pricingFaqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: [
+        {
+            "@type": "Question",
+            name: "How much does website development cost in India?",
+            acceptedAnswer: {
+                "@type": "Answer",
+                text: "Website development at Infygru starts from ₹14,999 for a 5-page business website. Custom web applications with CMS and automation start from ₹49,999. Enterprise projects (cloud, AI, multi-region) are custom-scoped. All plans include SEO setup, mobile-responsive design, and 1 month of support.",
+            },
+        },
+        {
+            "@type": "Question",
+            name: "What is the cost of Private Limited company registration in India?",
+            acceptedAnswer: {
+                "@type": "Answer",
+                text: "Private Limited company registration at Infygru starts from ₹2,499 as a standalone service, or ₹7,999 as part of the Growth Bundle (which includes GST registration, MSME, Trademark search, and DSC). Government fees and stamp duty are additional and vary by state.",
+            },
+        },
+        {
+            "@type": "Question",
+            name: "What is the GST registration fee?",
+            acceptedAnswer: {
+                "@type": "Answer",
+                text: "GST registration through Infygru starts from ₹2,499 including document collection, application filing, and certificate delivery. The government portal (GST.gov.in) itself does not charge a fee for GST registration — you only pay Infygru's professional service fee.",
+            },
+        },
+        {
+            "@type": "Question",
+            name: "How much does ITR filing cost?",
+            acceptedAnswer: {
+                "@type": "Answer",
+                text: "Individual ITR filing (ITR-1/ITR-2 for salaried employees and freelancers) starts from ₹999 per year. Business ITR filing including monthly GST returns, TDS filing, and annual accounts starts from ₹4,999 per year.",
+            },
+        },
+        {
+            "@type": "Question",
+            name: "Are there any hidden charges?",
+            acceptedAnswer: {
+                "@type": "Answer",
+                text: "No. Infygru's pricing is fully transparent with zero hidden fees. The price shown is the price you pay. For registrations, we clearly communicate any applicable government fees or stamp duties before you proceed.",
+            },
+        },
+        {
+            "@type": "Question",
+            name: "Do you offer EMI or instalment-based payment?",
+            acceptedAnswer: {
+                "@type": "Answer",
+                text: "Yes, for projects above ₹25,000 we offer milestone-based billing — typically 50% advance and 50% on delivery. Enterprise projects are billed per sprint. Contact our team to discuss flexible payment terms.",
+            },
+        },
+    ],
+};
+
 export const metadata: Metadata = {
     title: "Pricing | Web Development, Automation, Cloud & Business Registration Services",
     description: "Transparent, no-hidden-fee pricing for enterprise web development, n8n automation, cloud migration, company registration, GST filing, and compliance services. Starting ₹999.",
-    keywords: ["web development pricing Chennai", "n8n automation pricing India", "cloud migration cost", "company registration charges India", "GST filing fee", "IT services pricing India"],
+    keywords: [
+        "web development pricing Chennai",
+        "website development cost India",
+        "how much does a website cost in India",
+        "Next.js development cost India",
+        "n8n automation pricing India",
+        "cloud migration cost India",
+        "AWS migration cost India",
+        "company registration charges India",
+        "private limited company registration fee India",
+        "GST registration fee India",
+        "GST filing fee India",
+        "trademark registration cost India",
+        "ITR filing charges India",
+        "IT services pricing India",
+        "affordable web development India",
+        "cheap company registration India",
+        "startup registration cost India",
+        "LLP registration cost India",
+        "DevOps consulting pricing India",
+        "cybersecurity services pricing India",
+    ],
     alternates: { canonical: "https://infygru.com/pricing" },
     openGraph: {
         title: "Pricing | Transparent IT & Business Service Plans | Infygru",
@@ -434,6 +510,7 @@ export default function Pricing() {
     return (
         <div className="min-h-screen bg-white">
             <JsonLd data={pricingSchema} />
+            <JsonLd data={pricingFaqSchema} />
             {/* Hero */}
             <section className="pt-28 pb-14 text-center relative overflow-hidden">
                 <div className="absolute inset-0 bg-[linear-gradient(to_right,#f8fafc_1px,transparent_1px),linear-gradient(to_bottom,#f8fafc_1px,transparent_1px)] bg-[size:3rem_3rem]" />
