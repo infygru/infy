@@ -66,7 +66,7 @@ const legalLinks = [
 
 const trustBadges = [
     { icon: <Shield className="w-4 h-4" />, label: "SSL Secured", sub: "256-bit encrypted" },
-    { icon: <Award className="w-4 h-4" />, label: "MSME Registered", sub: "Govt. of India" },
+    { icon: <Award className="w-4 h-4" />, label: "MSME Registered", sub: "UDYAM-TN-02-0229734" },
     { icon: <CheckCircle className="w-4 h-4" />, label: "GST Registered", sub: "33AAHCI1877P1Z0" },
     { icon: <Building className="w-4 h-4" />, label: "Incorporated", sub: "MCA Registered" },
     { icon: <Globe className="w-4 h-4" />, label: "Pan-India Service", sub: "Remote & On-site" },
