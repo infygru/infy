@@ -360,6 +360,8 @@ export async function Footer() {
                             <p className="font-medium text-slate-500">© {year} {siteName} Private Limited. All Rights Reserved.</p>
                             <span className="hidden md:inline text-slate-800">|</span>
                             <span>CIN: U62099TN2023PTC161516</span>
+                            <span className="hidden md:inline text-slate-800">|</span>
+                            <span>GSTIN: 33AAHCI1877P1Z0</span>
                         </div>
                         <div className="flex items-center gap-4">
                             <div className="flex items-center gap-x-3 flex-wrap justify-center gap-y-1">
