@@ -359,7 +359,7 @@ export async function Footer() {
                         <div className="flex flex-wrap items-center justify-center md:justify-start gap-x-4 gap-y-1">
                             <p className="font-medium text-slate-500">© {year} {siteName} Private Limited. All Rights Reserved.</p>
                             <span className="hidden md:inline text-slate-800">|</span>
-                            <span>CIN: U72900TN2024PTC001234</span>
+                            <span>CIN: U62099TN2023PTC161516</span>
                         </div>
                         <div className="flex items-center gap-4">
                             <div className="flex items-center gap-x-3 flex-wrap justify-center gap-y-1">
